@@ -34,6 +34,7 @@ Full comparison: [docs/findings.md](docs/findings.md)
 
 ## ▶️ How to Open
 Download `social_media_dashboard.pbix` and open it in Power BI Desktop.
+https://app.powerbi.com/links/lTBmMqYFwn?ctid=1eb34f73-38dd-42db-98db-53b54e749d52&pbi_source=linkShare
 
 ## ⚠️ Limitations
 Differences between apps are modest and were not tested for statistical significance.
