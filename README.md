@@ -3,7 +3,8 @@
 ## 📊 Overview
 This Power BI dashboard compares user behaviour across **seven social media apps**: time spent, posting, likes, follows and engagement. I built it for my Data Visualization & Communication course (March 2025) and later revised it.
 
-<img width="2143" height="1236" alt="Screenshot 2026-12-29 020402" src="https://github.com/user-attachments/assets/b1cfc3e2-aec9-4ab6-b93d-80662bea4844" />
+<img width="2074" height="1162" alt="Screenshot 2026-12-29 014008" src="https://github.com/user-attachments/assets/16f41b9b-d7ca-4edc-82a4-d0615a803cae" />
+
 
 
 ## 📁 Dataset
