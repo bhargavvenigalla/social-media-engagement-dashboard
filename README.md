@@ -1,30 +1,44 @@
-# Social Media Engagement Dashboard | Power BI
+# 📱 Social Media Engagement & Usage Dashboard
 
-Comparing user behaviour across seven social media apps, built for my Data Visualization & Communication course (March 2025) and later revised.
+## 📊 Overview
+This Power BI dashboard compares user behaviour across **seven social media apps**: time spent, posting, likes, follows and engagement. I built it for my Data Visualization & Communication course (March 2025) and later revised it.
 
-![Dashboard](dashboard.png)
+<img width="2143" height="1236" alt="Screenshot 2026-12-29 020402" src="https://github.com/user-attachments/assets/b1cfc3e2-aec9-4ab6-b93d-80662bea4844" />
 
-## Key findings
-- **Instagram** is highest for average daily minutes (264.10), posts (11.33) and engagement (184.71).
+
+## 📁 Dataset
+- **Source:** [Social media usage dataset on Kaggle](https://www.kaggle.com/datasets/bhadramohit/social-media-usage-datasetapplications)
+- **Size:** 1,000 records
+- **Fields:** [docs/data.md](docs/data.md)
+
+## 📈 Dashboard Features
+🔹 **Daily minutes by app:** column chart of average time spent
+
+🔹 **Total engagement by app:** treemap
+
+🔹 **Posts per day by app:** column chart of averages
+
+🔹 **Daily activity:** average posts, likes and follows side by side
+
+🔹 **Likes per day:** line chart across apps
+
+🔹 **Filter and drill-through:** explore one app at a time
+
+## 💡 Key Findings
+- **Instagram** is highest for daily minutes (264.10), posts (11.33) and engagement (184.71).
 - **TikTok** is lowest for daily minutes (233.42) and engagement (168.97).
 - **Facebook** has the most likes per day (99.30), **Twitter** the fewest (90.19).
 
 Full comparison: [docs/findings.md](docs/findings.md)
 
-## Dashboard features
-- Daily minutes, posts, likes, follows and engagement by app
-- App filter and drill-through page
-
-## How to open
+## ▶️ How to Open
 Download `social_media_dashboard.pbix` and open it in Power BI Desktop.
 
-## Repository contents
-| File | Purpose |
-|---|---|
-| `social_media_dashboard.pbix` | Power BI report |
-| `dashboard.png` | Dashboard preview |
-| `docs/findings.md` | Results and recommendations |
-| `docs/data.md` | Data source and fields |
+## ⚠️ Limitations
+Differences between apps are modest and were not tested for statistical significance.
 
-## Tools
+## 🛠️ Tools
 Power BI
+
+## 👤 Author
+Bhargav Venigalla · [LinkedIn](https://www.linkedin.com/in/bhargav-venigalla/) · [GitHub](https://github.com/bhargavvenigalla)
