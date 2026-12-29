@@ -2,7 +2,8 @@
 
 Comparing user behaviour across seven social media platforms, built for my Data Visualization & Communication course (March 2025).
 
-![Dashboard](dashboard.png)
+<img width="2074" height="1162" alt="Screenshot 2026-12-29 014008" src="https://github.com/user-attachments/assets/a357ff27-b820-4409-8e35-a544a27ec2bb" />
+
 
 ## What the dashboard shows
 - Average daily minutes, posts, likes and follows by app
